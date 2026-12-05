@@ -111,12 +111,12 @@ export default function Home() {
               <div className="halo" aria-hidden="true" />
               <Image
                 className="hero__photo"
-                src="/img/edward.webp"
+                src="/img/edward-half.webp"
                 alt="S. Edward, pemilik @sigembulogic"
-                width={829}
-                height={1200}
+                width={480}
+                height={715}
                 priority
-                sizes="(max-width: 900px) 70vw, 460px"
+                sizes="(max-width: 900px) 88vw, 560px"
               />
               <Image
                 className="hero__fish float"

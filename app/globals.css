@@ -317,13 +317,13 @@ ul {
   position: relative;
   display: grid;
   place-items: end center;
-  min-height: 420px;
+  min-height: 0;
   order: -1;
 }
 .halo {
   position: absolute;
-  bottom: 4%;
-  width: min(86%, 440px);
+  bottom: 6%;
+  width: min(92%, 500px);
   aspect-ratio: 1;
   border-radius: 50%;
   background: radial-gradient(circle at 50% 40%, rgba(255, 220, 140, 0.55), rgba(209, 69, 122, 0.25) 55%, transparent 70%);
@@ -332,10 +332,11 @@ ul {
 }
 .hero__photo {
   position: relative;
-  width: auto;
-  height: min(520px, 62vw + 100px);
-  max-height: 560px;
-  filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.55));
+  width: min(100%, 440px);
+  height: auto;
+  filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.5));
+  -webkit-mask-image: linear-gradient(180deg, #000 80%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 80%, transparent 100%);
 }
 .hero__fish {
   position: absolute;
@@ -383,14 +384,14 @@ ul {
   }
   .hero__visual {
     order: 0;
-    min-height: 600px;
+    min-height: 560px;
   }
   .hero__photo {
-    height: min(600px, 74vh);
+    width: min(100%, 560px);
   }
   .hero__fish {
-    left: -14%;
-    top: 14%;
+    left: -12%;
+    top: 6%;
   }
   .scroll-hint {
     display: block;
