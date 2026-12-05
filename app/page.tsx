@@ -271,13 +271,22 @@ export default function Home() {
                     className={`card product reveal ${p.featured ? "product--featured" : ""} ${p.upcoming ? "product--upcoming" : ""}`}
                     style={{ transitionDelay: `${(i % 3) * 0.07}s` }}
                   >
-                    <div className="product__top">
-                      <span className="badge">{p.tag}</span>
-                      {off > 0 && <span className="badge badge--off">-{off}%</span>}
+                    <div className="product__media">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={p.image}
+                        alt={p.title}
+                        width={302}
+                        height={302}
+                        loading={i < 3 ? "eager" : "lazy"}
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="product__top">
+                        <span className="badge">{p.tag}</span>
+                        {off > 0 && <span className="badge badge--off">-{off}%</span>}
+                      </div>
                     </div>
-                    <div className="product__emoji" aria-hidden="true">
-                      {p.emoji}
-                    </div>
+                    <div className="product__body">
                     <h3>{p.title}</h3>
                     <div className="product__price">
                       <strong>{rupiah(p.price)}</strong>
@@ -287,6 +296,7 @@ export default function Home() {
                       {p.upcoming ? "Lihat" : "Beli sekarang"}{" "}
                       <ArrowUpRight size={16} />
                     </span>
+                    </div>
                   </a>
                 );
               })}
@@ -309,7 +319,16 @@ export default function Home() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    {s.emoji} {s.title}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      className="support__thumb"
+                      src={s.image}
+                      alt=""
+                      width={36}
+                      height={36}
+                      referrerPolicy="no-referrer"
+                    />
+                    {s.title}
                   </a>
                 ))}
               </div>

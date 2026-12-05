@@ -1,4 +1,5 @@
 export const LYNK = "https://lynk.id/sigembulogic";
+const CDN = "https://cdn.lynkid.my.id";
 
 export type Product = {
   title: string;
@@ -9,6 +10,7 @@ export type Product = {
   featured?: boolean;
   upcoming?: boolean;
   emoji: string;
+  image: string;
 };
 
 export const products: Product[] = [
@@ -20,6 +22,7 @@ export const products: Product[] = [
     href: `${LYNK}/edk0w81107mm`,
     featured: true,
     emoji: "🤑",
+    image: `${CDN}/products/30-11-2026/1796021180235_1473481.webp`,
   },
   {
     title: "SIGEMBULINDEX 📜 Watchlist Saham² Potensial",
@@ -28,6 +31,7 @@ export const products: Product[] = [
     href: `${LYNK}/0zmr539jkewo`,
     featured: true,
     emoji: "🤫",
+    image: `${CDN}/products/30-11-2026/1796011126394_1517504.webp`,
   },
   {
     title: "Cara Rahasia Maximalin Cash Nganggur Lv.1",
@@ -36,6 +40,7 @@ export const products: Product[] = [
     original: 75000,
     href: `${LYNK}/7o08w7z8m6ko`,
     emoji: "💸",
+    image: `${CDN}/products/21-11-2026/1795259041478_7559913.webp`,
   },
   {
     title: "Cara Rahasia Maximalin Cash Nganggur Lv.2",
@@ -44,6 +49,7 @@ export const products: Product[] = [
     original: 120000,
     href: `${LYNK}/zjozwyowpodd`,
     emoji: "💰",
+    image: `${CDN}/products/21-11-2026/1795259325255_3086200.webp`,
   },
   {
     title: "Cara Rahasia Maximalin Cash Nganggur Lv.3",
@@ -52,6 +58,7 @@ export const products: Product[] = [
     original: 150000,
     href: `${LYNK}/nr4qe7ln3dqg`,
     emoji: "🚀",
+    image: `${CDN}/products/21-11-2026/1795259464609_8738520.webp`,
   },
   {
     title: "📦 TOP SECRET @sigembulogic",
@@ -61,6 +68,7 @@ export const products: Product[] = [
     href: `${LYNK}/o0k2oql76m28`,
     upcoming: true,
     emoji: "🤑",
+    image: `${CDN}/products/21-11-2026/1795257673951_7251775.webp`,
   },
 ];
 
@@ -69,12 +77,14 @@ export const support = [
     title: "Traktir Kopi 5rb",
     emoji: "☕️",
     note: "Support",
+    image: `${CDN}/support/02-09-2026/1788319083109_9546595.webp?width=150&quality=90`,
     href: `${LYNK}/s/l1povyod9k2e`,
   },
   {
     title: "Traktir Kopi Cantik 15rb",
     emoji: "☕️",
     note: "Support",
+    image: `${CDN}/support/02-09-2026/1788318150531_2999589.webp?width=150&quality=90`,
     href: `${LYNK}/s/881rmylkzq6q`,
   },
 ];
